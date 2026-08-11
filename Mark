@@ -1,0 +1,58 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOSwXlLec7U2IpoiQA7Ixbv",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/jaya-prakash-25/Jaya-prakash/blob/main/Mark\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "kViBbUqf_RFp"
+      },
+      "outputs": [],
+      "source": [
+        "name = input('Enter your name: ')\n",
+        "m1 = int(input('Math mark: '))\n",
+        "m2 = int(input('Science mark: '))\n",
+        "m3 = int(input('English mark: '))\n",
+        "\n",
+        "total = m1 + m2 + m3\n",
+        "average = total / 3\n",
+        "\n",
+        "print('Student:', name)\n",
+        "print('Total:', total)\n",
+        "print('Average:', average)\n",
+        "\n",
+        "if average >= 90:\n",
+        "    print('Grade: A')\n",
+        "elif average >= 75:\n",
+        "    print('Grade: B')\n",
+        "else:\n",
+        "    print('Grade: C')"
+      ]
+    }
+  ]
+}
